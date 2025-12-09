@@ -1,68 +1,50 @@
-# Spring REST API – Software Engineers
+# 📘 Spring REST API – Demo Project
 
-This is a simple **Spring Boot 4** REST API built with **Java 21**, **Spring Web (MVC)**, **Spring Data JPA**, and **PostgreSQL**.  
-It exposes endpoints to manage `SoftwareEngineer` entities and demonstrates a clean layered architecture:
+This project is a simple and clean **Spring Boot REST API** built using **Java 21**, **Spring Boot 4**, and **PostgreSQL**.  
+It’s designed as a lightweight starter template for learning backend development and understanding how controllers, services, repositories, and the database all work together in a Spring application.
 
-> Controller → Service → Repository → PostgreSQL
+The API revolves around a single model — `SoftwareEngineer` — and demonstrates how to build and expose CRUD-like functionality in a clean, structured way.
 
 ---
 
 ## 🚀 Features
 
-- Java **21**
-- Spring Boot **4.0.0**
-- REST API using **spring-boot-starter-webmvc**
-- Persistence with **Spring Data JPA**
-- **PostgreSQL** database (via Docker)
-- Simple layered architecture:
-  - `Application` (entry point)
-  - `SoftwareEngineerController`
-  - `SoftwareEngineerService`
-  - `SoftwareEngineerRepository`
-  - `SoftwareEngineer` JPA entity
-- Example HTTP requests in `requests.http`
+- Modern **Java 21** + **Spring Boot 4** setup  
+- REST API built with **Spring Web (MVC)**  
+- Database persistence via **Spring Data JPA**  
+- **PostgreSQL** integration using Docker  
+- Clean layered architecture:
+  - **Controller → Service → Repository → Database**
+- Simple domain model for easy learning and extension  
+- Example API requests included (`requests.http`)  
 
 ---
 
-## 🛠 Tech Stack
+## 🧰 Tech Stack
 
-- **Language:** Java 21  
-- **Framework:** Spring Boot 4.0.0  
+- **Java:** 21  
+- **Framework:** Spring Boot 4  
 - **Web:** Spring Web MVC  
-- **Persistence:** Spring Data JPA  
-- **Database:** PostgreSQL (Docker container)  
-- **Build Tool:** Maven (with Maven Wrapper)  
+- **Database:** PostgreSQL  
+- **ORM:** JPA / Hibernate  
+- **Build Tool:** Maven  
 
-Main dependencies are configured in `pom.xml`:
-
-- `spring-boot-starter-webmvc`
-- `spring-boot-starter-data-jpa`
-- `org.postgresql:postgresql` (runtime driver)
+Dependencies are defined in `pom.xml` and kept intentionally minimal so the project stays easy to understand and modify.
 
 ---
 
 ## 📁 Project Structure
 
 ```text
-spring-boot/
-├── pom.xml
-├── docker-compose.yml
-├── mvnw / mvnw.cmd
-├── .gitignore
-├── requests.http
-├── src
-│   ├── main
-│   │   ├── java
-│   │   │   └── com/amigoscode/springboot
-│   │   │       ├── Application.java
-│   │   │       ├── SoftwareEngineer.java
-│   │   │       ├── SoftwareEngineerController.java
-│   │   │       ├── SoftwareEngineerService.java
-│   │   │       └── SoftwareEngineerRepository.java
-│   │   └── resources
-│   │       ├── application.properties
-│   │       ├── static/
-│   │       └── templates/
-│   └── test
-│       └── java/com/amigoscode/springboot/ApplicationTests.java
-└── target/ (build output)
+src/
+└── main/
+    ├── java/com/amigoscode/springboot/
+    │   ├── Application.java
+    │   ├── SoftwareEngineer.java
+    │   ├── SoftwareEngineerController.java
+    │   ├── SoftwareEngineerService.java
+    │   └── SoftwareEngineerRepository.java
+    └── resources/
+        ├── application.properties
+        ├── static/
+        └── templates/
